@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Ankush Kashyap — Portfolio 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.instagram.com" crossorigin>
+  <link rel="preconnect" href="https://static.cdninstagram.com" crossorigin>
+  <link rel="preconnect" href="https://scontent.cdninstagram.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bodoni+Moda:opsz,wght@6..96,400&family=Oswald:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body class="is-hero">
+  <a class="skip-link" href="#profile">Skip to portfolio content</a>
+
+  <a
+    href="https://www.instagram.com/itzfarhanq"
+    class="top-handle-link"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram profile @itzfarhanq"
+  ><span class="top-handle-text">@itzfarhanq</span></a>
+
+  <!-- Right-Side Vertical Icon Navigation (Scrollspy) -->
+  <nav class="pill-nav side-rail" aria-label="Portfolio sections">
+    <a href="#profile" class="pill-link" aria-label="Profile">
+      <svg viewBox="0 0 24 24" class="rail-icon" aria-hidden="true">
+        <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <path d="M4.5 20a7.5 7.5 0 0 1 15 0" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      </svg>
+      <span class="rail-tip" aria-hidden="true">PROFILE</span>
+    </a>
+    <a href="#project" class="pill-link" aria-label="Projects">
+      <svg viewBox="0 0 24 24" class="rail-icon" aria-hidden="true">
+        <rect x="3.5" y="3.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <rect x="13.5" y="3.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <rect x="13.5" y="13.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      </svg>
+      <span class="rail-tip" aria-hidden="true">PROJECTS</span>
+    </a>
+    <a href="#contact" class="pill-link" aria-label="Contact person">
+      <svg viewBox="0 0 24 24" class="rail-icon" aria-hidden="true">
+        <rect x="3.5" y="5.5" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <path d="M4.5 7l7.5 5.5L19.5 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="rail-tip" aria-hidden="true">CONTACT</span>
+    </a>
+  </nav>
+
+  <div class="snow-field snow-layer-back" id="snow-back" aria-hidden="true"></div>
+  <div class="snow-field snow-layer-mid" id="snow-mid" aria-hidden="true"></div>
+
+  <main id="portfolio-main">
+    <!-- ==================== SLIDE 1: HERO ==================== -->
+    <section id="start" class="slide slide-hero" tabindex="-1" aria-labelledby="hero-heading">
+      <div class="ambient-glow ambient-glow-hero" aria-hidden="true"></div>
+
+      <div class="hero-stage">
+        <div class="hero-banner">
+          <!-- Centered Glowing Display Lockup with 2D Curve-Following Snow -->
+          <div class="hero-title-group">
+            <div class="hero-text-glow" aria-hidden="true"></div>
+            <div class="hero-reveal-mask">
+              <h1 id="hero-heading" class="hero-lockup">
+                <span class="hero-word">PORTFOLIO</span>
+                <span class="hero-word-ice" aria-hidden="true">PORTFOLIO</span>
+                <span class="hero-word-snow" aria-hidden="true">PORTFOLIO</span>
+              </h1>
+            </div>
+            <div class="hero-reveal-mask">
+              <p class="hero-role">
+                <span class="role-square" aria-hidden="true"></span>
+                <span>CONTENT CREATOR</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photorealistic Frozen Winter Pond & Centered Reflection -->
+      <div class="hero-pond-scene" id="hero-pond">
+        <picture>
+          <source type="image/webp" srcset="assets/images/frozen-pond.webp">
+          <img src="assets/images/frozen-pond.jpg" alt="" class="pond-photo" width="1280" height="720" fetchpriority="high" decoding="async" aria-hidden="true">
+        </picture>
+
+        <!-- Frozen Mirror Reflection centered inside the Pond Ice -->
+        <div class="pond-reflection-plane" aria-hidden="true">
+          <div class="pond-reflection-text">PORTFOLIO</div>
+          <div class="pond-reflection-sub">CONTENT CREATOR</div>
+        </div>
+      </div>
+
+      <div class="snow-field snow-layer-front" id="snow-front" aria-hidden="true"></div>
+    </section>
+
+    <!-- ==================== SLIDE 2: PROFILE / ABOUT ME ==================== -->
+    <section id="profile" class="slide slide-profile" tabindex="-1" aria-labelledby="profile-heading">
+      <div class="profile-sticky-stage">
+        <div class="ambient-glow ambient-glow-profile" aria-hidden="true"></div>
+
+        <div class="slide-inner profile-grid">
+        <!-- Left Portrait Column -->
+        <div class="profile-left">
+          <p class="intro-kicker">HELLO, I AM</p>
+          <h2 id="profile-heading" class="profile-name" data-editable="name">ANKUSH KASHYAP</h2>
+
+          <figure class="profile-portrait-stage" id="binary-portrait-stage">
+            <div class="profile-photo-trigger binary-portrait-trigger" role="img" aria-label="Interactive black and white binary portrait of Ankush Kashyap — hover to spread binary digits">
+              <picture>
+                <source type="image/webp" srcset="assets/images/ankush-portrait.webp">
+                <img id="binary-source-img" src="assets/images/ankush-portrait.jpg" alt="" width="800" height="1000" decoding="async" aria-hidden="true">
+              </picture>
+              <canvas id="binary-portrait-canvas" class="binary-portrait-canvas" width="456" height="570" aria-hidden="true"></canvas>
+            </div>
+          </figure>
+        </div>
+
+        <!-- Right Bio & Skills Column -->
+        <div class="profile-right">
+          <div class="bio-block">
+            <h3 class="section-heading">ABOUT ME</h3>
+            <p class="bio-copy">
+              Hi, I'm <strong>Ankush Kashyap</strong>, a self-taught creative editor passionate about visual storytelling, photo manipulation, video editing, color grading, and graphic design. I love experimenting with new perspectives and improving my craft with every project.
+            </p>
+          </div>
+
+          <div class="skills-block">
+            <h3 class="section-heading">SOFTWARE SKILLS</h3>
+            <ul class="skills-row" aria-label="Editing and design software skills">
+              <li class="skill-badge skill-ps" title="Adobe Photoshop">
+                <span aria-hidden="true">Ps</span>
+                <span class="sr-only">Adobe Photoshop</span>
+              </li>
+              <li class="skill-badge skill-lr" title="Adobe Lightroom">
+                <span aria-hidden="true">Lr</span>
+                <span class="sr-only">Adobe Lightroom</span>
+              </li>
+              <li class="skill-badge skill-ae" title="Adobe After Effects">
+                <span aria-hidden="true">Ae</span>
+                <span class="sr-only">Adobe After Effects</span>
+              </li>
+              <li class="skill-badge skill-snapseed" title="Snapseed">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/skill-snapseed.webp">
+                  <img src="assets/images/skill-snapseed.png" alt="Snapseed" width="192" height="192" loading="lazy" decoding="async">
+                </picture>
+                <span class="sr-only">Snapseed</span>
+              </li>
+              <li class="skill-badge skill-capcut" title="CapCut">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/skill-capcut.webp">
+                  <img src="assets/images/skill-capcut.png" alt="CapCut" width="192" height="192" loading="lazy" decoding="async">
+                </picture>
+                <span class="sr-only">CapCut</span>
+              </li>
+              <li class="skill-badge skill-canva" title="Canva">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/skill-canva.webp">
+                  <img src="assets/images/skill-canva.png" alt="Canva" width="192" height="192" loading="lazy" decoding="async">
+                </picture>
+                <span class="sr-only">Canva</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="meta-columns">
+            <div class="meta-stack">
+              <div class="meta-group">
+                <h3 class="section-heading">CREATIVE JOURNEY</h3>
+                <p class="meta-primary">• 2024 – Present</p>
+                <p class="meta-sub">Exploring and refining photo editing, video editing, graphic design, color grading, and visual storytelling.</p>
+              </div>
+
+              <div class="meta-group">
+                <h3 class="section-heading">WHAT I DO</h3>
+                <ul class="what-list">
+                  <li>Photo Editing &amp; Manipulation</li>
+                  <li>Video Editing</li>
+                  <li>Graphic Design</li>
+                  <li>Color Grading</li>
+                  <li>Social Media Content Creation</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="meta-group">
+              <h3 class="section-heading">EXPERIENCE</h3>
+              <div class="exp-list">
+                <div class="exp-item">
+                  <p class="meta-title">NGO – Creative &amp; Media Volunteer</p>
+                  <p class="meta-sub">Created and edited visual content and awareness materials for NGO campaigns.</p>
+                </div>
+
+                <div class="exp-item">
+                  <p class="meta-title">Startup – Creative Design &amp; Editing</p>
+                  <p class="meta-sub">Designed branding concepts, promotional graphics, and social media creatives.</p>
+                </div>
+
+                <div class="exp-item">
+                  <p class="meta-title">Freelance – Photo &amp; Video Editing</p>
+                  <p class="meta-sub">Delivered photo manipulation and video edits for international client projects.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="language-block">
+            <h3 class="section-heading">LANGUAGE (COMMUNICATION)</h3>
+            <dl class="lang-list">
+              <div class="lang-row">
+                <dt>ENGLISH</dt>
+                <dd>100%</dd>
+                <span class="lang-track" aria-hidden="true"><span style="width:100%"></span></span>
+              </div>
+              <div class="lang-row">
+                <dt>HINDI</dt>
+                <dd>100%</dd>
+                <span class="lang-track" aria-hidden="true"><span style="width:100%"></span></span>
+              </div>
+            </dl>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: PROJECTS (SAMPLE PHOTOS & VIDEOS) ==================== -->
+    <section id="project" class="slide slide-project" tabindex="-1" aria-labelledby="project-heading">
+      <div class="ambient-glow ambient-glow-project" aria-hidden="true"></div>
+
+      <div class="slide-inner project-wrap">
+        <header class="project-header">
+          <div class="project-title-row">
+            <h2 id="project-heading" class="project-title">PROJECTS</h2>
+          </div>
+
+          <!-- Unified segmented pill slider for All Showcase, Sample Photos, Sample Videos -->
+          <div class="filter-bar" role="group" aria-label="Filter showcase by media type">
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">ALL SHOWCASE</button>
+            <button type="button" class="filter-pill" data-filter="photo" aria-pressed="false">SAMPLE PHOTOS</button>
+            <button type="button" class="filter-pill" data-filter="video" aria-pressed="false">SAMPLE VIDEOS</button>
+          </div>
+        </header>
+
+        <!-- Exact Bento Grid from Reference (Photos & Graphic Samples) -->
+        <div class="recap-bento" data-media-group="photo">
+          <!-- Left Tall Slot + Two Bottom Poster Slots -->
+          <div class="bento-col-left">
+            <div class="bento-card card-cartoon">
+              <div class="cartoon-sheet">
+                <div class="cartoon-row">
+                  <button type="button" class="chibi-card is-photo-sub card-photo-1-top" data-media-kind="photo" data-lightbox-type="photo" data-title="Coming Online" data-caption="" data-src="assets/images/photo-1-top-coming-online.webp" aria-label="Coming Online portal artwork">
+                    <picture>
+                      <source type="image/webp" srcset="assets/images/photo-1-top-coming-online.webp">
+                      <img src="assets/images/photo-1-top-coming-online.jpg" alt="Coming Online glowing portal artwork" width="819" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+                    </picture>
+                  </button>
+                  <button type="button" class="chibi-card is-photo-sub card-photo-1-mid" data-media-kind="photo" data-lightbox-type="photo" data-title="Sample Graphics" data-caption="" data-src="assets/images/photo-1-mid-sample-graphics.webp" aria-label="Sample Graphics poster">
+                    <picture>
+                      <source type="image/webp" srcset="assets/images/photo-1-mid-sample-graphics.webp">
+                      <img src="assets/images/photo-1-mid-sample-graphics.jpg" alt="Sample Graphics @itzfarhanq poster" width="819" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+                    </picture>
+                  </button>
+                  <button type="button" class="chibi-card is-photo-sub card-photo-1-bot" data-media-kind="photo" data-lightbox-type="photo" data-title="RED Chicken" data-caption="" data-src="assets/images/photo-1-bot-red-chicken.webp" aria-label="RED Chicken social card">
+                    <picture>
+                      <source type="image/webp" srcset="assets/images/photo-1-bot-red-chicken.webp">
+                      <img src="assets/images/photo-1-bot-red-chicken.jpg" alt="RED Chicken @itzfarhanq dish social card" width="1024" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+                    </picture>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="logo-pair">
+              <button type="button" class="bento-card card-photo-slot card-photo-2" data-media-kind="photo" data-lightbox-type="photo" data-title="Happy Holidays &amp; Happy New Year" data-caption="" data-src="assets/images/photo-2-holidays.webp" aria-label="Happy Holidays and Happy New Year card">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/photo-2-holidays.webp">
+                  <img src="assets/images/photo-2-holidays.jpg" alt="Happy Holidays and Happy New Year card @itzfarhanq" width="768" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+              </button>
+              <button type="button" class="bento-card card-photo-slot card-photo-3" data-media-kind="photo" data-lightbox-type="photo" data-title="Burger Promo" data-caption="" data-src="assets/images/photo-3-burger.webp" aria-label="Burger promotional poster">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/photo-3-burger.webp">
+                  <img src="assets/images/photo-3-burger.jpg" alt="Burger promotional poster" width="819" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Main Bento Grid -->
+          <div class="bento-main-grid">
+            <!-- Top Row -->
+            <button type="button" class="bento-card card-photo-slot card-photo-4" data-media-kind="photo" data-lightbox-type="photo" data-title="Moonplane" data-caption="" data-src="assets/images/photo-4-moonplane.webp" data-insta-url="https://www.instagram.com/p/DhI_itrzX49/" aria-label="Moonplane silhouette photograph">
+              <picture>
+                <source type="image/webp" srcset="assets/images/photo-4-moonplane.webp">
+                <img src="assets/images/photo-4-moonplane.jpg" alt="Moonplane silhouette across moon" width="768" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+              </picture>
+            </button>
+
+            <button type="button" class="bento-card card-photo-slot card-photo-5" data-media-kind="photo" data-lightbox-type="photo" data-title="Crimson Sunset" data-caption="" data-src="assets/images/photo-5-sunset.webp" data-insta-url="https://www.instagram.com/p/Dgj3mIrzAkY/" aria-label="Deep crimson sunset photograph">
+              <picture>
+                <source type="image/webp" srcset="assets/images/photo-5-sunset.webp">
+                <img src="assets/images/photo-5-sunset.jpg" alt="Deep crimson sunset" width="768" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+              </picture>
+            </button>
+
+            <button type="button" class="bento-card card-photo-slot card-photo-6" data-media-kind="photo" data-lightbox-type="photo" data-title="Night Walk" data-caption="" data-src="assets/images/photo-6-human-walking.webp" data-insta-url="https://www.instagram.com/p/Dgz1jEKNkSG/" aria-label="Silhouette walking under streetlamp photograph">
+              <picture>
+                <source type="image/webp" srcset="assets/images/photo-6-human-walking.webp">
+                <img src="assets/images/photo-6-human-walking.jpg" alt="Silhouette walking under streetlamp" width="768" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+              </picture>
+            </button>
+
+            <!-- Bottom Row -->
+            <button type="button" class="bento-card card-photo-slot card-photo-7" data-media-kind="photo" data-lightbox-type="photo" data-title="Qutub Minar" data-caption="" data-src="assets/images/photo-7-qutub-minar.webp" data-insta-url="https://www.instagram.com/p/Daj_QtckzUp/" aria-label="Qutub Minar photograph">
+              <picture>
+                <source type="image/webp" srcset="assets/images/photo-7-qutub-minar.webp">
+                <img src="assets/images/photo-7-qutub-minar.jpg" alt="Qutub Minar framed by stone arch" width="769" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+              </picture>
+            </button>
+
+            <button type="button" class="bento-card card-photo-slot card-photo-8" data-media-kind="photo" data-lightbox-type="photo" data-title="Clocktower" data-caption="" data-src="assets/images/photo-8-clocktower.webp" data-insta-url="https://www.instagram.com/p/DcO9_0Mzp67/" aria-label="Brick clocktower at dusk photograph">
+              <picture>
+                <source type="image/webp" srcset="assets/images/photo-8-clocktower.webp">
+                <img src="assets/images/photo-8-clocktower.jpg" alt="Brick clocktower at dusk" width="768" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+              </picture>
+            </button>
+
+            <button type="button" class="bento-card card-photo-slot card-photo-9" data-media-kind="photo" data-lightbox-type="photo" data-title="Hillside Street" data-caption="" data-src="assets/images/photo-9-hill-street.webp" data-insta-url="https://www.instagram.com/p/DeCg22JTmmS/" aria-label="Street traffic officer in hillside town photograph">
+              <picture>
+                <source type="image/webp" srcset="assets/images/photo-9-hill-street.webp">
+                <img src="assets/images/photo-9-hill-street.jpg" alt="Street traffic officer in hillside town" width="768" height="1024" loading="lazy" decoding="async" fetchpriority="low">
+              </picture>
+            </button>
+          </div>
+        </div>
+
+        <!-- Video Reels Strip (Playable MP4 Reels right inside Project section) -->
+        <div class="videos-showcase" data-media-group="video">
+          <div class="videos-subheader">
+            <div>
+              <h3 class="section-heading">VIDEO REELS</h3>
+            </div>
+          </div>
+
+          <div class="video-grid">
+            <button type="button" class="video-card reel-card" data-lightbox-type="photo" data-title="Reel 1" data-caption="" data-src="assets/images/reel-1-cover.webp" data-insta-url="https://www.instagram.com/reel/DhNQnjvBQhy/" aria-label="Watch Instagram Reel 1">
+              <div class="video-frame">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/reel-1-cover.webp">
+                  <img class="reel-cover-img" src="assets/images/reel-1-cover.jpg" alt="Instagram Reel 1 cover" width="640" height="360" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+                <span class="reel-play-pill" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18"><polygon points="8,5 19,12 8,19" fill="currentColor"/></svg>
+                </span>
+              </div>
+            </button>
+
+            <button type="button" class="video-card reel-card reel-card-2" data-lightbox-type="photo" data-title="Reel 2" data-caption="" data-src="assets/images/reel-2-cover.webp" data-insta-url="https://www.instagram.com/reel/Dg_YQqfzpMd/" aria-label="Watch Instagram Reel 2">
+              <div class="video-frame">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/reel-2-cover.webp">
+                  <img class="reel-cover-img" src="assets/images/reel-2-cover.jpg" alt="Instagram Reel 2 cover" width="320" height="569" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+                <span class="reel-play-pill" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18"><polygon points="8,5 19,12 8,19" fill="currentColor"/></svg>
+                </span>
+              </div>
+            </button>
+
+            <button type="button" class="video-card reel-card reel-card-3" data-lightbox-type="photo" data-title="Reel 3" data-caption="" data-src="assets/images/reel-3-cover.webp" data-insta-url="https://www.instagram.com/reel/Dg4OfW4NBDz/" aria-label="Watch Instagram Reel 3">
+              <div class="video-frame">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/reel-3-cover.webp">
+                  <img class="reel-cover-img" src="assets/images/reel-3-cover.jpg" alt="Instagram Reel 3 cover" width="640" height="1136" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+                <span class="reel-play-pill" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18"><polygon points="8,5 19,12 8,19" fill="currentColor"/></svg>
+                </span>
+              </div>
+            </button>
+
+            <button type="button" class="video-card reel-card" data-lightbox-type="photo" data-title="Reel 4" data-caption="" data-src="assets/images/reel-4-cover.webp" data-insta-url="https://www.instagram.com/reel/Dg76N2gN8g6/" aria-label="Watch Instagram Reel 4">
+              <div class="video-frame">
+                <picture>
+                  <source type="image/webp" srcset="assets/images/reel-4-cover.webp">
+                  <img class="reel-cover-img" src="assets/images/reel-4-cover.jpg" alt="Instagram Reel 4 cover" width="720" height="405" loading="lazy" decoding="async" fetchpriority="low">
+                </picture>
+                <span class="reel-play-pill" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18"><polygon points="8,5 19,12 8,19" fill="currentColor"/></svg>
+                </span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: CONTACT PERSON / THANK YOU 2025 ==================== -->
+    <section id="contact" class="slide slide-contact" tabindex="-1" aria-labelledby="contact-heading">
+      <div class="ambient-glow ambient-glow-contact" aria-hidden="true"></div>
+
+      <div class="contact-sticky-stage">
+        <div class="slide-inner contact-grid">
+          <!-- Left Curved Contact Orbit around PFP -->
+          <div class="contact-left">
+            <h2 id="contact-heading" class="section-heading contact-mobile-title">CONTACT ME</h2>
+            <figure class="contact-orbit-wrap">
+              <div class="contact-orbit-stage">
+                <svg class="contact-arc-svg" viewBox="0 0 260 260" aria-hidden="true">
+                  <defs>
+                    <path id="contact-curve-path" d="M 206.3 252.1 A 144 144 0 0 0 268.4 90.3" />
+                  </defs>
+                  <text class="contact-arc-text">
+                    <textPath href="#contact-curve-path" startOffset="50%" text-anchor="middle">CONTACT ME</textPath>
+                  </text>
+                </svg>
+
+                <div class="contact-avatar-btn">
+                  <picture>
+                    <source type="image/webp" srcset="assets/images/contact-portrait-ankush.webp">
+                    <img src="assets/images/contact-portrait-ankush.jpg" alt="Ankush Kashyap" width="1024" height="872" loading="lazy" decoding="async" fetchpriority="low">
+                  </picture>
+                </div>
+
+                <ul class="social-stack">
+                  <li>
+                    <a href="https://www.instagram.com/itzfarhanq" target="_blank" rel="noopener noreferrer" class="social-row" aria-label="Instagram @itzfarhanq">
+                      <span class="social-circle" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://youtube.com/@ankushkash21?si=stLrgeY8m71dL0Y3" target="_blank" rel="noopener noreferrer" class="social-row" aria-label="YouTube @ankushkash21">
+                      <span class="social-circle" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="currentColor"/><polygon points="10,9 16,12 10,15" fill="#fff"/></svg>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="mailto:ankushkashyap5070@gmail.com" class="social-row" data-copy="ankushkashyap5070@gmail.com" aria-label="Email ankushkashyap5070@gmail.com">
+                      <span class="social-circle" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1.8V10.8L12 15.3l6.2-4.5V18H20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2l-8 5.8L4 6z" fill="currentColor"/></svg>
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </figure>
+          </div>
+
+          <!-- Right "THANK YOU" -->
+          <div class="contact-right">
+            <div class="thank-you-lockup">
+              <p class="thank-you-word">THANK YOU</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Native Modal Lightbox for Photo & Video Samples -->
+  <dialog id="media-dialog" class="media-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-frame">
+      <div class="dialog-topbar">
+        <div>
+          <h1 id="dialog-title" class="dialog-title">Media Preview</h1>
+          <p id="dialog-caption" class="dialog-caption"></p>
+        </div>
+        <form method="dialog">
+          <button type="submit" value="close" class="dialog-close-btn" autofocus aria-label="Close media preview">CLOSE ✕</button>
+        </form>
+      </div>
+      <div id="dialog-stage" class="dialog-stage"></div>
+    </div>
+  </dialog>
+
+  <!-- Native Options / Personalize Modal -->
+  <dialog id="options-dialog" class="options-dialog" closedby="any" aria-labelledby="options-title">
+    <div class="dialog-frame options-frame">
+      <div class="dialog-topbar">
+        <div>
+          <h1 id="options-title" class="dialog-title">PORTFOLIO OPTIONS</h1>
+          <p class="dialog-caption">Preview this template or customize the creator label in real time.</p>
+        </div>
+        <form method="dialog">
+          <button type="submit" value="close" class="dialog-close-btn" autofocus aria-label="Close options dialog">DONE ✕</button>
+        </form>
+      </div>
+
+      <form class="options-form" id="options-form">
+        <label class="opt-field">
+          <span>Creator Name</span>
+          <input type="text" id="opt-name" value="ANKUSH KASHYAP" maxlength="32">
+        </label>
+        <label class="opt-field">
+          <span>Role Subtitle</span>
+          <input type="text" id="opt-role" value="CONTENT CREATOR" maxlength="32">
+        </label>
+        <label class="opt-field">
+          <span>Year Badge</span>
+          <input type="text" id="opt-year" value="2025" maxlength="6">
+        </label>
+        <label class="opt-toggle">
+          <input type="checkbox" id="opt-embers" checked>
+          <span>Show ambient ember glow particles</span>
+        </label>
+        <label class="opt-toggle">
+          <input type="checkbox" id="opt-tags" checked>
+          <span>Show “SAMPLE” corner labels on sample photos</span>
+        </label>
+      </form>
+    </div>
+  </dialog>
+
+  <div class="toast-status" id="toast-status" role="status" aria-live="polite"></div>
+</body>
+</html>
