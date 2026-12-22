@@ -2574,9 +2574,37 @@ img {
 
 /* ==================== RESPONSIVE BREAKPOINTS ==================== */
 @media (max-width: 960px) {
-  .profile-grid,
-  .recap-bento,
-  .contact-grid,
+  .slide {
+    padding-inline-end: 4.75rem;
+  }
+  .slide-hero,
+  .slide-profile,
+  .slide-contact {
+    padding-inline-end: 0;
+  }
+  .profile-sticky-stage,
+  .contact-sticky-stage {
+    padding-inline-end: 4.75rem;
+  }
+  .profile-grid {
+    grid-template-columns: minmax(11rem, 0.8fr) minmax(15rem, 1.2fr);
+    gap: 1.25rem;
+  }
+  .recap-bento {
+    grid-template-columns: minmax(11rem, 0.88fr) minmax(14rem, 1.32fr);
+    gap: 0.75rem;
+  }
+  .contact-grid {
+    grid-template-columns: minmax(14rem, 1fr) minmax(12rem, 1fr);
+    gap: 1rem;
+  }
+  .contact-orbit-stage {
+    transform: scale(0.88);
+    transform-origin: center;
+  }
+  .thank-you-word {
+    font-size: clamp(2.8rem, 2rem + 4.5vw, 4.4rem);
+  }
   .insta-showcase-grid {
     grid-template-columns: 1fr;
   }
@@ -2591,79 +2619,130 @@ img {
   .dialog-insta-iframe {
     min-height: 24rem;
   }
-  .bento-main-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: auto;
-  }
-  .video-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 680px) {
   .slide {
-    padding-inline-end: 3.4rem;
+    padding-inline: 1rem 3.4rem;
   }
   .slide-hero,
   .slide-profile,
   .slide-contact {
-    padding-inline-end: 0;
-  }
-  .slide-contact {
-    min-block-size: 100svh;
+    padding-inline: 0;
   }
   .profile-sticky-stage,
   .contact-sticky-stage {
-    padding-inline-end: 3.4rem;
-    position: relative;
+    padding: 3.25rem 3.4rem 0.65rem 1rem;
   }
-  .contact-mobile-title {
-    display: block;
-    margin-bottom: 1rem;
+  .profile-grid,
+  .recap-bento,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
   }
-  .thank-you-word {
-    white-space: normal;
+  .profile-left {
+    display: grid;
+    grid-template-columns: 4.2rem 1fr;
+    align-items: center;
+    text-align: left;
+    gap: 0.1rem 0.7rem;
+  }
+  .profile-left .intro-kicker {
+    grid-column: 2;
+    align-self: end;
+    font-size: 0.72rem;
+  }
+  .profile-name {
+    grid-column: 2;
+    align-self: start;
+    font-size: 1.48rem;
+    margin: 0;
+  }
+  .profile-portrait-stage {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 4.2rem;
+  }
+  .profile-right {
+    gap: 0.45rem;
+  }
+  .profile-right .section-heading {
+    font-size: 0.98rem;
+    margin-bottom: 0.18rem;
+  }
+  .bio-copy {
+    font-size: 0.74rem;
+    line-height: 1.28;
+  }
+  .skills-row {
+    gap: 0.42rem;
+  }
+  .skill-badge {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 8px;
+    font-size: 0.94rem;
+  }
+  .skill-badge:nth-child(1) { --skill-range: contain 2% contain 22%; }
+  .skill-badge:nth-child(2) { --skill-range: contain 12% contain 32%; }
+  .skill-badge:nth-child(3) { --skill-range: contain 22% contain 42%; }
+  .skill-badge:nth-child(4) { --skill-range: contain 32% contain 52%; }
+  .skill-badge:nth-child(5) { --skill-range: contain 42% contain 62%; }
+  .skill-badge:nth-child(6) { --skill-range: contain 52% contain 74%; }
+  .meta-columns {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+  .meta-stack {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+    align-items: start;
+  }
+  .exp-list {
+    gap: 0.24rem;
+  }
+  .profile-right .meta-primary,
+  .profile-right .meta-title {
+    font-size: 0.78rem;
+    margin: 0.04rem 0;
+  }
+  .profile-right .meta-sub {
+    font-size: 0.71rem;
+    line-height: 1.25;
+  }
+  .what-list {
+    gap: 0.24rem 0.3rem;
+  }
+  .what-list li {
+    font-size: 0.66rem;
+    padding: 0.1rem 0.4rem;
+  }
+  .bento-main-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 0.5rem;
+  }
+  .video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .contact-sticky-stage {
+    align-content: center;
+  }
+  .contact-left {
+    display: flex;
+    justify-content: center;
   }
   .contact-orbit-wrap {
-    padding: 0;
-    gap: 1.1rem;
+    padding-inline: 0.5rem;
   }
   .contact-orbit-stage {
-    width: auto;
-    height: auto;
-    gap: 1rem;
+    transform: scale(0.84);
+    transform-origin: center;
   }
-  .contact-orbit-ring,
-  .contact-arc-svg {
-    display: none;
-  }
-  .contact-avatar-btn {
-    width: 200px;
-    height: 200px;
-  }
-  .social-stack {
-    position: static;
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    gap: 1.15rem;
-    pointer-events: auto;
-  }
-  .social-stack li,
-  .social-stack li:nth-child(n) {
-    position: static;
-    transform: none !important;
-    opacity: 1 !important;
-    pointer-events: auto !important;
-  }
-  .avatar-sign {
-    width: auto;
-  }
-  .meta-columns,
-  .bento-main-grid,
-  .video-grid {
-    grid-template-columns: 1fr;
+  .thank-you-word {
+    font-size: clamp(2.8rem, 11vw, 4rem);
   }
   .side-rail {
     right: 0.45rem;

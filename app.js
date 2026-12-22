@@ -1049,19 +1049,6 @@ function initContactOrbit() {
   };
 
   const renderProgress = (progress) => {
-    if (window.innerWidth <= 680) {
-      if (arcSvg) {
-        arcSvg.style.opacity = '';
-        arcSvg.style.transform = '';
-      }
-      for (const item of items) {
-        item.style.opacity = '';
-        item.style.transform = '';
-        item.style.pointerEvents = '';
-      }
-      return;
-    }
-
     if (arcSvg) {
       const tArc = Math.max(0, Math.min(1, progress / 0.58));
       const eArc = easeSmooth(tArc);
