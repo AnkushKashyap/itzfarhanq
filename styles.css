@@ -2574,6 +2574,23 @@ img {
 
 /* ==================== RESPONSIVE BREAKPOINTS ==================== */
 @media (max-width: 960px) {
+  .hero-text-glow {
+    filter: none;
+    background: radial-gradient(
+      ellipse 66% 62% at 50% 48%,
+      rgba(215, 232, 248, 0.15) 0%,
+      rgba(205, 226, 246, 0.105) 22%,
+      rgba(195, 218, 242, 0.065) 42%,
+      rgba(185, 210, 238, 0.032) 60%,
+      rgba(180, 206, 235, 0.012) 74%,
+      transparent 88%
+    );
+  }
+  .hero-word {
+    text-shadow:
+      0 0 12px rgba(255, 255, 255, 0.28),
+      0 0 28px rgba(210, 230, 250, 0.14);
+  }
   .hero-pond-scene {
     height: clamp(20rem, 42vh, 28rem);
   }
