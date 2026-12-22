@@ -2574,6 +2574,9 @@ img {
 
 /* ==================== RESPONSIVE BREAKPOINTS ==================== */
 @media (max-width: 960px) {
+  .hero-pond-scene {
+    height: clamp(20rem, 42vh, 28rem);
+  }
   .slide {
     padding-inline-end: 4.75rem;
   }
@@ -2622,6 +2625,18 @@ img {
 }
 
 @media (max-width: 680px) {
+  .hero-pond-scene {
+    height: clamp(17rem, 36vh, 20.5rem);
+  }
+  .pond-photo {
+    width: 148%;
+    max-width: none;
+    object-fit: cover;
+  }
+  .pond-reflection-plane {
+    top: 56%;
+    mask-image: radial-gradient(ellipse 38% 54% at 50% 44%, rgba(0, 0, 0, 0.98) 24%, transparent 84%);
+  }
   .slide {
     padding-inline: 1rem 3.4rem;
   }
